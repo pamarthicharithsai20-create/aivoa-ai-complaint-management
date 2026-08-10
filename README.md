@@ -141,7 +141,3 @@ During incoming inspection, 18 cartons were found with broken blister pockets an
 - Similarity-based duplicate complaint detection
 - CAPA recommendations and complaint trend analytics
 - Audit trails, electronic signatures, role-based access, and validated GxP controls
-
-## Author
-
-Submitted as part of the AIVOA.AI Round 1 AI Product Engineer assessment.

@@ -1,4 +1,4 @@
-# AIVOA.AI — AI-Powered Customer Complaint Management System
+# AI-Powered Customer Complaint Management System
 
 A full-stack prototype for logging and triaging pharmaceutical API/FDF customer complaints. The application accepts customer complaint text, uses an AI-oriented LangGraph workflow to prefill a controlled complaint form and generate a preliminary risk assessment, then saves the human-reviewed record in SQL storage.
 
